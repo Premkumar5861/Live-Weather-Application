@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <!-- Background -->
+  <rect width="64" height="64" fill="white"></rect>
+
+  <!-- Outer Gauge Circle -->
+  <circle cx="32" cy="34" r="18" fill="none" stroke="black" stroke-width="2.5"></circle>
+
+  <!-- Inner Gauge Circle -->
+  <circle cx="32" cy="34" r="12" fill="none" stroke="black" stroke-width="1.5"></circle>
+
+  <!-- Needle -->
+  <line x1="32" y1="34" x2="44" y2="26" stroke="black" stroke-width="2.5" stroke-linecap="round"></line>
+
+  <!-- Center Pivot -->
+  <circle cx="32" cy="34" r="2.5" fill="black"></circle>
+
+  <!-- Gauge Marks -->
+  <line x1="32" y1="14" x2="32" y2="18" stroke="black" stroke-width="2"></line>
+  <line x1="18" y1="22" x2="21" y2="25" stroke="black" stroke-width="2"></line>
+  <line x1="46" y1="22" x2="43" y2="25" stroke="black" stroke-width="2"></line>
+
+</svg>
